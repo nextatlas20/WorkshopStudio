@@ -16,3 +16,5 @@ is scheduled.
 The program team reviews every `submit/*` branch against `CONTRIBUTING.md` and
 records the decision on the Program Board in Notion. Accepted workshops are
 collected into a seasonal catalog branch.
+
+<!-- fix typo in branch name -->
