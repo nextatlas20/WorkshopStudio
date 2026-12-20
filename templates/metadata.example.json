@@ -1,0 +1,9 @@
+{
+  "title": "Example workshop",
+  "instructor": "Example Instructor",
+  "track": "Foundations",
+  "duration_minutes": 90,
+  "level": "beginner",
+  "capacity": 25,
+  "format": "hands-on"
+}
